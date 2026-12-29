@@ -1,5 +1,17 @@
 const modelImages = {
 
+  gucci: {
+    "Mac80": "https://images.stockx.com/images/Gucci-MAC80-Off-White.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1683836670&w=700",
+    "Run": "https://images.stockx.com/images/Gucci-Run-White-Black-Product.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1738617130&w=700",
+    "Basket": "https://images.novelship.com/product/gucci_basket_low__white_demetra_red__0_59126.octet-stream?auto=compress&bg=FFFFFF&fit=fill&fm=webp&h=1200&pad=80&q=75&trim=color&w=1200",
+    "Ultrapace R": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/049/583/690/original/620337_2ET10_8761.png.png?width=750",
+    "Flashtrek": "https://cdn.theluxurycloset.com/uploads/opt/products/full/luxury-women-gucci-used-shoes-p1004994-001.jpg"
+  },
+  prada: {
+    "Collapse": "https://www.obliqueshop.com/data/item/Y1D06556/thumb-_5Li75Zumain_600x600.png"
+  },
+
+
   balenciaga: {
     "Track 2": "https://images.stockx.com/images/Balenciaga-Track-2-White-Product.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1687415504&w=700",
     "Phantom": "https://images.novelship.com/product/1683621981660_Balenciaga0.jpeg?auto=compress&bg=FFFFFF&fit=fill&fm=webp&h=1200&pad=80&q=75&trim=color&w=1200",
