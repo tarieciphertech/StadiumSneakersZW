@@ -1,5 +1,24 @@
 const modelImages = {
 
+  puma: {
+    "Palermo": "https://images.puma.net/images/396463/11/sv01/fnd/UKR/",
+    "RS-X": "https://static.stileo.it/img/800x800bt/463172070.jpg",
+    "Deviate Nitro 3": "https://2app.kicksonfire.com/kofapp/upload/events_images/ipad_puma-x-the-brooklyn-circus-deviate-nitro-3-alpine-snow-hibiscus-flower-0.png",
+    "MB.03": "https://www.shoebacca.com/cdn/shop/files/37891601_1l_grande.jpg?v=1771801124"
+  },
+  reebok: {
+    "Club C 85": "https://www.reebok.com/cdn/shop/files/100000016_SLC_eCom_479c2d7c-ddf4-4e8c-a430-91311f4b9f3f.jpg?v=1775046257",
+    "Nano X4": "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100074187_SLC_eCom-tif.png?v=1734093824&width=500"
+  },
+  converse: {
+    "Chuck 70 High": "https://streetwear.gr/50176-thickbox_default/converse-chuck-70-classic-high-top.jpg",
+    "Weapon Ox": "https://converse.ca/cdn/shop/files/A07240C_A07240C_A_107X1_2eb4ed8f-1db3-4c5a-ad78-b7c4efff6e63.jpg?v=1747651711&width=1920"
+  },
+  vans: {
+    "Old Skool": "https://cdn.shoplightspeed.com/shops/633370/files/69975379/image.jpg"
+  },
+
+
   "air-jordan": {
     "Air Jordan 1 High": "https://static.flexdog.fr/flexdog-0/products/images/133ef2cf-2d2f-44d6-b812-ad19b0ca5991_imager.jpeg?quality=80&width=1920",
     "Air Jordan 11": "https://www.kicks.com.co/media/catalog/product/c/t/ct8012-116-phsrh000-2000.png?bg-color=255%2C255%2C255&canvas=%3A&fit=bounds&format=jpeg&height=&optimize=medium&width="
