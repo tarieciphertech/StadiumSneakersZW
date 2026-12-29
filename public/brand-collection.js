@@ -1,4 +1,24 @@
 const modelImages = {
+
+  "air-jordan": {
+    "Air Jordan 1 High": "https://static.flexdog.fr/flexdog-0/products/images/133ef2cf-2d2f-44d6-b812-ad19b0ca5991_imager.jpeg?quality=80&width=1920",
+    "Air Jordan 11": "https://www.kicks.com.co/media/catalog/product/c/t/ct8012-116-phsrh000-2000.png?bg-color=255%2C255%2C255&canvas=%3A&fit=bounds&format=jpeg&height=&optimize=medium&width="
+  },
+  hoka: {
+    "Clifton 9": "https://cdn11.bigcommerce.com/s-21x65e8kfn/images/stencil/original/products/69687/343182/HOK2538_1000_1__12265.1723043918.jpg",
+    "Bondi 9": "https://coastalrunco.com/cdn/shop/files/hoka-bondi-9-scarpe-running-uomo-drizzle-downpour-1162011-dnp-A.jpg?v=1740860046"
+  },
+  "on-running": {
+    "Cloud 5": "https://www.centrumnordicwalking.pl/hpeciai/98ca591f5aee53034123b137405260bf/eng_pl_Men-shoes-On-Running-Cloud-5-All-White-16559_2.png",
+    "Cloudmonster 2": "https://www.highsnobiety.com/static-assets/dato/1708641733-on-running-cloudmonster-2-shoe-4.jpg"
+  },
+  vans: {
+    "Old Skool": "https://classic.cdn.media.amplience.net/i/hibbett/2203V_0201_right"
+  },
+  asics: {
+    "GEL-Kayano 31": "https://me.asics.com/media/catalog/product/cache/7a53c16109c576b004801c61c9184a99/1/0/1012B670_100_SL_LT_1.jpg"
+  },
+
   adidas: {
     "Samba OG": "https://chicagocitysports.com/cdn/shop/files/UnisexadidasOriginalsSambaOGShoesCloudWhiteIE3439_1.jpg?v=1746547519&width=2400",
     "Gazelle Indoor": "https://atmos.co.id/cdn/shop/files/atmosnew-2025-11-04T160527.697_1360x.png?v=1762247472",
