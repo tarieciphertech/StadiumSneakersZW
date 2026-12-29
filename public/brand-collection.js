@@ -1,63 +1,101 @@
 const modelImages = {
-
-  skechers: {
+  "skechers": {
     "Max Cushioning Elite": "https://www.sneakers4u.nl/img/images/2022/09/19/17693_BBK_F-scaled.jpg",
     "GO RUN Consistent": "https://www.sneakers4u.nl/img/images/2023/03/01/220034_GYNV_F-scaled.jpg",
-    "Uno - Night Shades": "https://www.nsport.ba/UserFiles/products/big/03/22/zenske-patike-skechers-uno---night-shades-73667-PUR.jpg"
+    "Uno - Night Shades": "https://www.nsport.ba/UserFiles/products/big/03/22/zenske-patike-skechers-uno---night-shades-73667-PUR.jpg",
+    "Arch Fit 2.0": "https://skechers.fi/cdn/shop/files/521884_232700BBK_1.jpg?v=1734513335",
+    "GO WALK Flex": "https://www.skechers.in/on/demandware.static/-/Sites-skechers_india/default/dw5b13257e/images/large/216481-1.jpg",
+    "Slip-ins Summits": "https://media.schuhe-lueke.com/shop/images/product/238/aussenseite/aussenseite_2330090118.jpg?width=1120",
+    "Afterburn": "https://i5.walmartimages.com/asr/3c46aebe-52ef-448b-973f-999d1ae62fbf.6474fa1f48693fa25688583f38062922.jpeg",
+    "Uno - Stand on Air": "https://planetasport.rs/media/catalog/product/cache/730df358d17d054d41286016a848c691/5/2/52458-wht.jpg?v=3e07c8f8d4",
+    "D'Lites": "https://www.skechers.co.th/cdn/shop/files/150038_NAT_1x_5e047c42-00d5-438e-b673-7221be31c76d.jpg?v=1767153991",
+    "Go Run Ride 11": "https://aad216.a-cdn.akinoncloud.com/products/2023/11/20/82720/8f2f6312-80a8-4c00-af1f-5eb23063e15e_size2010x2010_cropCenter.jpg",
   },
-  fila: {
+  "fila": {
     "Memory Workshift": "https://www.jdsports.cy/2868063-product_horizontal/fila-memory-workshift-footwear.jpg",
     "Electrove 2": "https://d12pyt3j061pk9.cloudfront.net/images/detailed/813/5RM02200-166_1.webp?t=1693924575",
-    "Casim": "https://www.cosmossport.cy/2933270-product_large/fila-heritage-casim.jpg"
+    "Casim": "https://www.cosmossport.cy/2933270-product_large/fila-heritage-casim.jpg",
+    "MB": "https://i.ebayimg.com/images/g/SOUAAOSwjV1h6H0-/s-l1200.png",
+    "Original Fitness": "https://images.novelship.com/product/fila_original_fitness__white__11f16lt-150_0_31726.jpeg",
+    "FX-100": "https://cdn.sportmaster.ru/upload/mdm/media_content/resize/d26/768_1024_4bb6/73862460299.jpg",
+    "Oakmont TR": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/043/912/455/original/1JM00845_053.png.png?width=750",
+    "Disruptor II": "https://kicksecuador.com/cdn/shop/files/imgi_49_Name_280422.jpg?v=1771867695",
+    "Grant Hill 2": "https://images.novelship.com/product/fila_grant_hill_2__white_black_red__1bm00639-113_0_34345.jpeg?auto=compress&bg=FFFFFF&fit=fill&fm=webp&h=1200&pad=80&q=75&trim=color&w=1200",
+    "Ray Tracer": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/051/075/932/original/1RM01028_125.png.png?width=750",
   },
-  vans: {
+  "vans": {
     "Skate Old Skool": "https://anchorskate.com/html/upload/save_image/1004123532_651cdd8424f78.jpeg",
-    "Ultrarange Neo VR3": "https://atlasstoked.com/153295-large_default/zapatillas-vans-ultrarange-neo-vr3-black-white-949575.jpg"
+    "Ultrarange Neo VR3": "https://atlasstoked.com/153295-large_default/zapatillas-vans-ultrarange-neo-vr3-black-white-949575.jpg",
+    "Slip-On": "https://ninetimesskateshop.com/cdn/shop/products/ezgif.com-gif-maker_17.jpg?v=1643671218",
+    "Authentic": "https://sizeer.ro/media/cache/gallery/rc/5o8inpxi/vans-authentic-barbati-sneakers-negru-vn000ee3blk1.jpg",
+    "Half Cab": "https://www.daddiesboardshop.com/cdn/shop/products/194901610212-1_1280x.jpg?v=1624039260",
+    "Knu Skool": "https://cdn.media.amplience.net/i/frasersdev/11101203_o_a4.jpg?v=20240417082012",
+    "Old Skool": "https://classic.cdn.media.amplience.net/i/hibbett/2203V_0201_right",
   },
-
-
-  yeezy: {
+  "yeezy": {
+    "450": "https://www.crepslocker.com/cdn/shop/files/adidas-yeezy-450-resin-gy4110-side.jpg?v=1689202129",
+    "500": "https://whatsyoursize.co.uk/cdn/shop/products/adidas-yeezy-500-ash-grey-GX3607_1_1350x1350_00f9c557-0557-4872-9964-aa18f6953aeb-880568.png?v=1705079168",
     "Boost 700 V2": "https://www.shoebacca.com/cdn/shop/files/FU7914_1l.jpg?v=1771832401",
     "Boost 380": "https://d2cva83hdk3bwc.cloudfront.net/adidas-yeezy-boost-380-mist-1.jpg",
-    "500": "https://whatsyoursize.co.uk/cdn/shop/products/adidas-yeezy-500-ash-grey-GX3607_1_1350x1350_00f9c557-0557-4872-9964-aa18f6953aeb-880568.png?v=1705079168",
     "700 V3": "https://www.shoebacca.com/cdn/shop/files/ID1674_1l.jpg?v=1772986793",
-    "450": "https://www.crepslocker.com/cdn/shop/files/adidas-yeezy-450-resin-gy4110-side.jpg?v=1689202129",
-    "QNTM": "https://images-beta.laced.com/products/489c1cd2-b00a-4132-8345-0da8cc386bac.jpg?width=3840"
+    "QNTM": "https://images-beta.laced.com/products/489c1cd2-b00a-4132-8345-0da8cc386bac.jpg?width=3840",
+    "Boost 350 V2": "https://www.kershkicks.co.uk/cdn/shop/files/8a8ab243-e714-4d27-bdcb-4150b613f9cd_jpg.webp?v=1745404086",
+    "Boost 700": "https://vuoplug.fi/cdn/shop/files/img01_917e6ae1-2fa5-4e60-88a9-b266246647e6.webp?v=1773424096&width=1118",
+    "Foam Runner": "https://content.deadstock.de/media/pages/uploads/2023/07/48e0c31f15-1731408471/adidas-yeezy-foam-runner-stone-salt-gv6840-deadstock-1-900x.webp",
+    "Slide": "https://flowerkickz.gr/cdn/shop/files/flowerkickz-Yeezy_Slide_Dark_Onyx-ID5103_cb81036b-0b82-4545-9cd3-51bc955d174b.jpg?v=1733114339&width=1445",
   },
-  salomon: {
+  "salomon": {
     "Aero Glide 2": "https://tshop.r10s.jp/neoglobe/cabinet/salomon/l47573900.jpg",
-    "Alphacross 5": "https://salomonsports.co.za/cdn/shop/files/473131F.jpg?v=1747297884&width=2000"
-  },
-
-
-  asics: {
-    "GEL-Quantum 360": "https://shoegrab.com.au/cdn/shop/files/ShoeGrab_AsicsQuantum3601BlackBlack001_1024x1024.png?v=1764537615",
-    "GEL-Cumulus 26": "https://www.sportsdirect.com/images/imgzoom/21/21257203_xxl.jpg"
-  },
-  salomon: {
+    "Alphacross 5": "https://salomonsports.co.za/cdn/shop/files/473131F.jpg?v=1747297884&width=2000",
     "Sense Ride 5": "https://img.myshopline.com/image/store/1732590537176/c44ff4e0b7614abd8c374627295bb1de_1445x.png?h=850&q=80&w=850",
-    "Thundercross": "https://salomon.co.nz/cdn/shop/files/L47523100_8_GHO_THUNDERCROSS_Safari_SulphurSpring_Black_1024x1024.png?v=1704340553"
+    "Thundercross": "https://salomon.co.nz/cdn/shop/files/L47523100_8_GHO_THUNDERCROSS_Safari_SulphurSpring_Black_1024x1024.png?v=1704340553",
+    "XA Pro 3D": "https://salomonsports.co.za/cdn/shop/files/475833.jpg?v=1721652035",
+    "X Ultra 4": "https://salomon.co.kr/cdn/shop/products/L41385600_0_GHO_XULTRA4_1200x1200.png?v=1675816125",
+    "ACS Pro": "https://img.myshopline.com/image/store/1741074147875/L47448400-0-GHO-ACSPROMetal-Phantom-Arona-1.png?h=2000&w=2000",
+    "Speedcross 6": "https://www.holabirdsports.com/cdn/shop/files/042816_1.jpg?v=1738361316&width=2048",
+    "XT-6": "https://media.sivasdescalzo.com/media/catalog/product/L/4/L413951_sivasdescalzo-SALOMON-XT-6_ADVANCED-1615821532-1.jpg",
+    "XT-4 OG": "https://salomon.jp/cdn/shop/files/L49187100_0_GHO_XT-4OG_White_LunarRock_NightSky_400x.png?v=1768373314",
+  },
+  "asics": {
+    "GEL-Quantum 360": "https://shoegrab.com.au/cdn/shop/files/ShoeGrab_AsicsQuantum3601BlackBlack001_1024x1024.png?v=1764537615",
+    "GEL-Cumulus 26": "https://www.sportsdirect.com/images/imgzoom/21/21257203_xxl.jpg",
+    "GEL-NYC": "https://sneakerpolitics.com/cdn/shop/files/Sneaker-Politics-ASICS-GELNYC-1203A383.109-WB-1.jpg?v=1755289634",
+    "Japan S": "https://d9k6g0fi21yil.cloudfront.net/8-1191A163_100_01.jpg",
+    "GEL-Kayano 31": "https://me.asics.com/media/catalog/product/cache/7a53c16109c576b004801c61c9184a99/1/0/1012B670_100_SL_LT_1.jpg",
+    "GEL-Nimbus 27": "https://www.sportvision.cz/files/thumbs/files/images/slike_proizvoda/media/101/1011B958-400/images/thumbs_800/1011B958-400_800_800px.jpg",
+    "GT-2000 13": "https://cdn.shopify.com/s/files/1/0603/3031/1875/files/1_792a2bfb-b7af-497d-abde-ace433b82a5f_1080x.jpg?=75&v=1729477551",
+    "GEL-1130": "https://www.buzzsneakers.rs/files/images/slike-proizvoda/media/120/1201B019-100/images/1201B019-100.jpg",
+    "GEL-Kayano 14": "https://uptown-store.fr/cdn/shop/files/6DE9C13C-BD30-4039-A09C-7D46509E9428.png?v=1737654441&width=1066",
+    "Novablast 5": "https://cdn.sportshop.com/catalog/product/1500/1500/1/9/199882_1.jpg?v=f3a896ea056ec8e4",
   },
   "under-armour": {
     "Curry 12": "https://sullyssports.com/cdn/shop/files/6000736-001_1800x1800.jpg?v=1765560745",
     "HOVR Phantom 3": "https://www.cosmossport.gr/2796169/under-armour-ua-hovr-phantom-3-se.jpg",
-    "Infinite Pro": "https://www.bfgcdn.com/1500_1500_90/023-1738/under-armour-ua-infinite-pro-running-shoes-detail-6.jpg"
+    "Infinite Pro": "https://www.bfgcdn.com/1500_1500_90/023-1738/under-armour-ua-infinite-pro-running-shoes-detail-6.jpg",
+    "Curry 11": "https://image.rakuten.co.jp/lustyle-arc/cabinet/09921709/09922691/09925186/curry11.jpg",
   },
-
-
   "new-balance": {
-    "550": "https://images-beta.laced.com/products/ce1e2d2e-fd62-421a-86d7-c8edfea2adf0.jpg?width=3840",
+    "327": "https://images.laced.com/products/5a15f957-bbdb-4dab-93a3-4c9453d01937.jpg?fill=solid&fit=fill&h=630&w=1200",
+    "530": "https://nb.scene7.com/is/image/NB/u530klb_nb_02_i?%24dw_detail_main_lg%24=&bgc=f1f1f1&bgcolor=f1f1f1&blendMode=mult&hei=1600&layer=1&scale=10&wid=1600",
+    "550": "https://campioshop.ru/upload/iblock/e7b/56or4l9brxx6og3j4hbe1vgcb9skh8gl.jpg",
+    "993": "https://sitem.ssgcdn.com/09/97/30/item/1000481309709_i1_750.jpg",
+    "9060": "https://static.luck-d.com/product/3775/main_carousel/NEW_BALANCE_9060_SEA_SALT_WHITE_U9060ECA_38767.jpg",
     "574 Core": "https://www.beyondstore.fi/tuotekuvat/1200x1200/ml574evg_nb_02_i-dw_detail_main_lg-bgc-f1f1f1-layer-1-bgcolor-f1f1f1-blendMode-mult-scale-10-wid-1600-hei-1600-2.jpg",
-    "327": "https://images.novelship.com/product/new_balance_327__team_forest_green__ms327gb_0_46645.jpeg?auto=compress&bg=FFFFFF&fit=fill&fm=webp&h=1200&pad=80&q=75&trim=color&w=1200",
-    "Fresh Foam X 1080": "https://www.highsnobiety.com/static-assets/dato/1726854730-new-balance-fresh-foam-x-1080v14-sneaker-4.jpg"
+    "Fresh Foam X 1080": "https://newbalance.ch/cdn/shop/files/6709227b-c799-4eb0-9b6c-68c5ff8baa6f.png?v=1768550963&width=1024",
+    "990v6": "https://newbalance.ua/img/photos/photo44947.jpg",
+    "2002R": "https://static.shoeprize.com/open_raffle/main_carousel/None/ML2002RC-shoeprize-NEW-BALANCE-2002R-GREY-17839-1643352818668.jpg",
+    "1906R": "https://www.consortium.co.uk/media/catalog/product/cache/1/image/1000x/af097278c5db4767b0fe9bb92fe21690/n/e/new-balance-1906r-silver-metallic-black-sea-salt-m1906rer_0000_cat.jpg",
   },
   "air-jordan": {
-    "Air Jordan 3": "https://www.sportchek.ca/api/v1/product/api/v1/product/image/77270713f?baseStoreId=SC&impolicy=mZoom&imwidth=640&lang=en_CA&subscription-key=c01ef3612328420c9f5cd9277e815a0e",
-    "Air Jordan 5": "https://images.laced.com/products/7a3205e0-9586-4823-ba31-54c0638b55ba.jpg?auto=format&fit=max&q=75&w=3840",
+    "Air Jordan 3": "https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2023/02/goat-air-jordan-3-retro-white-cement-reimagined-release-date-3.jpg?cbr=1&fit=max&q=90&w=1260",
+    "Air Jordan 5": "https://image-raw.reversible.com/raw_images/704c586a97d50756a7a4e8c00e7e086d0596d7677b7ca29fff5219e73a26fe0c",
     "Air Jordan 6": "https://media-www.sportchek.ca/product/div-05-footwear/dpt-80-footwear/sdpt-01-mens/334397698/nike-men-s-women-s-air-jordan-3-retro-basketball-shoes-3cdc1563-9860-4d38-a3d6-bc401f1fc315-jpgrendition.jpg",
-    "Air Jordan 12": "https://sneak.fi/cdn/shop/files/Sneak-Air-Jordan-12-Retro-Taxi-Flip-1.webp?v=1730207051&width=1080"
+    "Air Jordan 12": "https://sneak.fi/cdn/shop/files/Sneak-Air-Jordan-12-Retro-Taxi-Flip-1.webp?v=1730207051&width=1080",
+    "Air Jordan 1 Low": "https://www.nike.com.kw/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dweedb7cb9/nk/ab3/e/c/8/1/9/ab3ec819_7808_4cd8_ba1c_b1e9386c8540.jpg",
+    "Air Jordan 1 High": "https://static.flexdog.fr/flexdog-0/products/images/133ef2cf-2d2f-44d6-b812-ad19b0ca5991_imager.jpeg?quality=80&width=1920",
+    "Air Jordan 4": "https://theshoecity.co.za/cdn/shop/files/pixelcut-export-1706674881941.jpg?v=1752000312&width=1946",
+    "Air Jordan 11": "https://www.kicks.com.co/media/catalog/product/c/t/ct8012-116-phsrh000-2000.png?bg-color=255%2C255%2C255&canvas=%3A&fit=bounds&format=jpeg&height=&optimize=medium&width=",
   },
-
   "gucci": {
     "Rhyton": "https://media.gucci.com/style/DarkGray_Center_0_0_490x490/1625732106/680870_UMO00_9742_001_100_0000_Light-Mens-Gucci-100-Rhyton-sneaker.jpg",
     "Screener": "https://res-cms.gucci.cn/public-images/prod/resources/5465519Y9209666/5465519Y9209666_White_Center_0_0_2400x2400_1.jpg",
@@ -77,14 +115,6 @@ const modelImages = {
   },
   "alexander-mcqueen": {
     "Oversized Sneaker": "https://cdn.shopify.com/s/files/1/0603/3031/1875/files/main-square_7e9f50c9-e426-4b09-8198-6a6c3fea34c3_3840x.jpg?=75&v=1702347809",
-  },
-  "air-jordan": {
-    "Air Jordan 1 Low": "https://www.nike.com.kw/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dweedb7cb9/nk/ab3/e/c/8/1/9/ab3ec819_7808_4cd8_ba1c_b1e9386c8540.jpg",
-    "Air Jordan 1 High": "https://static.flexdog.fr/flexdog-0/products/images/133ef2cf-2d2f-44d6-b812-ad19b0ca5991_imager.jpeg?quality=80&width=1920",
-    "Air Jordan 3": "https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2023/02/goat-air-jordan-3-retro-white-cement-reimagined-release-date-3.jpg?cbr=1&fit=max&q=90&w=1260",
-    "Air Jordan 4": "https://theshoecity.co.za/cdn/shop/files/pixelcut-export-1706674881941.jpg?v=1752000312&width=1946",
-    "Air Jordan 5": "https://image-raw.reversible.com/raw_images/704c586a97d50756a7a4e8c00e7e086d0596d7677b7ca29fff5219e73a26fe0c",
-    "Air Jordan 11": "https://www.kicks.com.co/media/catalog/product/c/t/ct8012-116-phsrh000-2000.png?bg-color=255%2C255%2C255&canvas=%3A&fit=bounds&format=jpeg&height=&optimize=medium&width=",
   },
   "adidas": {
     "Forum Low": "https://shop.gqjapan.jp/cdn/shop/files/FY7756_11_FOOTWEAR_3D-Rendering_SideLateralLeftView_transparent.png?v=1741840084&width=1946",
@@ -133,27 +163,6 @@ const modelImages = {
     "Cloud 5": "https://www.centrumnordicwalking.pl/hpeciai/98ca591f5aee53034123b137405260bf/eng_pl_Men-shoes-On-Running-Cloud-5-All-White-16559_2.png",
     "Cloudmonster 2": "https://www.highsnobiety.com/static-assets/dato/1708641733-on-running-cloudmonster-2-shoe-4.jpg",
   },
-  "new-balance": {
-    "327": "https://images.laced.com/products/5a15f957-bbdb-4dab-93a3-4c9453d01937.jpg?fill=solid&fit=fill&h=630&w=1200",
-    "530": "https://nb.scene7.com/is/image/NB/u530klb_nb_02_i?%24dw_detail_main_lg%24=&bgc=f1f1f1&bgcolor=f1f1f1&blendMode=mult&hei=1600&layer=1&scale=10&wid=1600",
-    "550": "https://campioshop.ru/upload/iblock/e7b/56or4l9brxx6og3j4hbe1vgcb9skh8gl.jpg",
-    "993": "https://sitem.ssgcdn.com/09/97/30/item/1000481309709_i1_750.jpg",
-    "9060": "https://static.luck-d.com/product/3775/main_carousel/NEW_BALANCE_9060_SEA_SALT_WHITE_U9060ECA_38767.jpg",
-    "990v6": "https://newbalance.ua/img/photos/photo44947.jpg",
-    "Fresh Foam X 1080": "https://newbalance.ch/cdn/shop/files/6709227b-c799-4eb0-9b6c-68c5ff8baa6f.png?v=1768550963&width=1024",
-    "574 Core": "https://www.beyondstore.fi/tuotekuvat/1200x1200/ml574evg_nb_02_i-dw_detail_main_lg-bgc-f1f1f1-layer-1-bgcolor-f1f1f1-blendMode-mult-scale-10-wid-1600-hei-1600-2.jpg",
-    "2002R": "https://static.shoeprize.com/open_raffle/main_carousel/None/ML2002RC-shoeprize-NEW-BALANCE-2002R-GREY-17839-1643352818668.jpg",
-    "1906R": "https://www.consortium.co.uk/media/catalog/product/cache/1/image/1000x/af097278c5db4767b0fe9bb92fe21690/n/e/new-balance-1906r-silver-metallic-black-sea-salt-m1906rer_0000_cat.jpg",
-  },
-  "fila": {
-    "MB": "https://i.ebayimg.com/images/g/SOUAAOSwjV1h6H0-/s-l1200.png",
-    "Original Fitness": "https://images.novelship.com/product/fila_original_fitness__white__11f16lt-150_0_31726.jpeg",
-    "FX-100": "https://cdn.sportmaster.ru/upload/mdm/media_content/resize/d26/768_1024_4bb6/73862460299.jpg",
-    "Oakmont TR": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/043/912/455/original/1JM00845_053.png.png?width=750",
-    "Disruptor II": "https://kicksecuador.com/cdn/shop/files/imgi_49_Name_280422.jpg?v=1771867695",
-    "Grant Hill 2": "https://images.novelship.com/product/fila_grant_hill_2__white_black_red__1bm00639-113_0_34345.jpeg?auto=compress&bg=FFFFFF&fit=fill&fm=webp&h=1200&pad=80&q=75&trim=color&w=1200",
-    "Ray Tracer": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/051/075/932/original/1RM01028_125.png.png?width=750",
-  },
   "converse": {
     "Run Star Hike": "https://8f08a8-hoss.akinoncloud.com/products/2021/02/05/296117/10b030b3-2c24-4d8f-bf68-4a0d23e073cc_size2010x2010_cropCenter.jpg",
     "Chuck Taylor Lift": "https://www.converse.sg/media/catalog/product/0/8/0883-CON560251C000006-1.jpg",
@@ -177,32 +186,6 @@ const modelImages = {
     "Club C 85": "https://www.reebok.com/cdn/shop/files/100000016_SLC_eCom_479c2d7c-ddf4-4e8c-a430-91311f4b9f3f.jpg?v=1775046257",
     "Nano X4": "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100074187_SLC_eCom-tif.png?v=1734093824&width=500",
   },
-  "vans": {
-    "Slip-On": "https://ninetimesskateshop.com/cdn/shop/products/ezgif.com-gif-maker_17.jpg?v=1643671218",
-    "Authentic": "https://sizeer.ro/media/cache/gallery/rc/5o8inpxi/vans-authentic-barbati-sneakers-negru-vn000ee3blk1.jpg",
-    "Half Cab": "https://www.daddiesboardshop.com/cdn/shop/products/194901610212-1_1280x.jpg?v=1624039260",
-    "Knu Skool": "https://cdn.media.amplience.net/i/frasersdev/11101203_o_a4.jpg?v=20240417082012",
-    "Old Skool": "https://classic.cdn.media.amplience.net/i/hibbett/2203V_0201_right",
-  },
-  "skechers": {
-    "Arch Fit 2.0": "https://skechers.fi/cdn/shop/files/521884_232700BBK_1.jpg?v=1734513335",
-    "GO WALK Flex": "https://www.skechers.in/on/demandware.static/-/Sites-skechers_india/default/dw5b13257e/images/large/216481-1.jpg",
-    "Slip-ins Summits": "https://media.schuhe-lueke.com/shop/images/product/238/aussenseite/aussenseite_2330090118.jpg?width=1120",
-    "Afterburn": "https://i5.walmartimages.com/asr/3c46aebe-52ef-448b-973f-999d1ae62fbf.6474fa1f48693fa25688583f38062922.jpeg",
-    "Uno - Stand on Air": "https://planetasport.rs/media/catalog/product/cache/730df358d17d054d41286016a848c691/5/2/52458-wht.jpg?v=3e07c8f8d4",
-    "D'Lites": "https://www.skechers.co.th/cdn/shop/files/150038_NAT_1x_5e047c42-00d5-438e-b673-7221be31c76d.jpg?v=1767153991",
-    "Go Run Ride 11": "https://aad216.a-cdn.akinoncloud.com/products/2023/11/20/82720/8f2f6312-80a8-4c00-af1f-5eb23063e15e_size2010x2010_cropCenter.jpg",
-  },
-  "asics": {
-    "GEL-NYC": "https://sneakerpolitics.com/cdn/shop/files/Sneaker-Politics-ASICS-GELNYC-1203A383.109-WB-1.jpg?v=1755289634",
-    "Japan S": "https://d9k6g0fi21yil.cloudfront.net/8-1191A163_100_01.jpg",
-    "GEL-Kayano 31": "https://me.asics.com/media/catalog/product/cache/7a53c16109c576b004801c61c9184a99/1/0/1012B670_100_SL_LT_1.jpg",
-    "GEL-Nimbus 27": "https://www.sportvision.cz/files/thumbs/files/images/slike_proizvoda/media/101/1011B958-400/images/thumbs_800/1011B958-400_800_800px.jpg",
-    "GT-2000 13": "https://cdn.shopify.com/s/files/1/0603/3031/1875/files/1_792a2bfb-b7af-497d-abde-ace433b82a5f_1080x.jpg?=75&v=1729477551",
-    "GEL-1130": "https://www.buzzsneakers.rs/files/images/slike-proizvoda/media/120/1201B019-100/images/1201B019-100.jpg",
-    "GEL-Kayano 14": "https://uptown-store.fr/cdn/shop/files/6DE9C13C-BD30-4039-A09C-7D46509E9428.png?v=1737654441&width=1066",
-    "Novablast 5": "https://cdn.sportshop.com/catalog/product/1500/1500/1/9/199882_1.jpg?v=f3a896ea056ec8e4",
-  },
   "nike": {
     "Air Force 1 '07": "https://nikeclprod.vtexassets.com/arquivos/ids/160793/CW2288_111_A_PREM.jpg?v=637654399803530000",
     "Dunk Low": "https://imgnike-a.akamaihd.net/1300x1300/08159958A3.jpg",
@@ -213,23 +196,6 @@ const modelImages = {
     "Dunk High": "https://h-o-h.store/cdn/shop/products/image_e786a889-8c97-480e-b7bb-359d8a4d82df.png?v=1681778179&width=1445",
     "Vomero 5": "https://atmospink.co.id/cdn/shop/files/AtmosCleanBg_95_1360x.png?v=1721618651",
     "Air Jordan 4": "https://trilogymerchph.com/cdn/shop/files/AIR-JORDAN-4-RETRO-WHITE-BLACK-VIVID-SULFUR-AQ9129-101-1_530x%402x.jpg?v=1712990516",
-  },
-  "yeezy": {
-    "Boost 350 V2": "https://www.kershkicks.co.uk/cdn/shop/files/8a8ab243-e714-4d27-bdcb-4150b613f9cd_jpg.webp?v=1745404086",
-    "Boost 700": "https://vuoplug.fi/cdn/shop/files/img01_917e6ae1-2fa5-4e60-88a9-b266246647e6.webp?v=1773424096&width=1118",
-    "Foam Runner": "https://content.deadstock.de/media/pages/uploads/2023/07/48e0c31f15-1731408471/adidas-yeezy-foam-runner-stone-salt-gv6840-deadstock-1-900x.webp",
-    "Slide": "https://flowerkickz.gr/cdn/shop/files/flowerkickz-Yeezy_Slide_Dark_Onyx-ID5103_cb81036b-0b82-4545-9cd3-51bc955d174b.jpg?v=1733114339&width=1445",
-  },
-  "salomon": {
-    "XA Pro 3D": "https://salomonsports.co.za/cdn/shop/files/475833.jpg?v=1721652035",
-    "X Ultra 4": "https://salomon.co.kr/cdn/shop/products/L41385600_0_GHO_XULTRA4_1200x1200.png?v=1675816125",
-    "ACS Pro": "https://img.myshopline.com/image/store/1741074147875/L47448400-0-GHO-ACSPROMetal-Phantom-Arona-1.png?h=2000&w=2000",
-    "Speedcross 6": "https://www.holabirdsports.com/cdn/shop/files/042816_1.jpg?v=1738361316&width=2048",
-    "XT-6": "https://media.sivasdescalzo.com/media/catalog/product/L/4/L413951_sivasdescalzo-SALOMON-XT-6_ADVANCED-1615821532-1.jpg",
-    "XT-4 OG": "https://salomon.jp/cdn/shop/files/L49187100_0_GHO_XT-4OG_White_LunarRock_NightSky_400x.png?v=1768373314",
-  },
-  "under-armour": {
-    "Curry 11": "https://image.rakuten.co.jp/lustyle-arc/cabinet/09921709/09922691/09925186/curry11.jpg",
   },
 };
 
