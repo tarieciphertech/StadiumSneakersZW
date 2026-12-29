@@ -1,9 +1,16 @@
 const modelImages = {
-
   "alexander-mcqueen": {
-    "Hike Sneaker": "https://cdn.clothbase.com/uploads/faaeb3a7-3c19-498d-8f00-74fdb8fbdfc3/image.jpg"
+    "Hike Sneaker": "https://cdn.clothbase.com/uploads/faaeb3a7-3c19-498d-8f00-74fdb8fbdfc3/image.jpg",
+    "Larry Sneaker": "https://splendor-store-eg.com/wp-content/uploads/2024/04/IMG_%D9%A2%D9%A0%D9%A2%D9%A4%D9%A0%D9%A4%D9%A0%D9%A6_%D9%A0%D9%A6%D9%A0%D7%A1%D9%A1.jpg",
+    "Deck Plimsoll": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/109/204/290/original/1042557_01.jpg.jpeg?width=750",
+    "Court Trainer": "https://images.novelship.com/product/alexander_mcqueen_court_trainer__white_beige__7051_0_78597.jpeg?auto=compress&bg=FFFFFF&fit=fill&fm=webp&h=1200&pad=80&q=75&trim=color&w=1200",
+    "Hybrid Sneaker": "https://product.hstatic.net/200000456445/product/ucts_giay-nam-alexander-mcqueen-hybrid-sneaker-_black_-627225whz621071_c8c5956a01b141769cff429a9edb63c5.png",
+    "Oversized Runner": "https://sidekicks.co.uk/cdn/shop/files/Alexander-McQueen-Oversized-Runner-Optic-White-Black-Product.webp?v=1739755563",
+    "Tread Boot": "https://images.stockx.com/images/Alexander-McQueen-Tread-Slick-Boot-White-White-Product.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1738193358&w=700",
+    "Tread Slick": "https://images.stockx.com/360/Alexander-McQueen-Tread-Slick-Low-Lace-Up-White-White/Images/Alexander-McQueen-Tread-Slick-Low-Lace-Up-White-White/Lv2/img01.jpg?dpr=1&h=384&q=60&updated_at=1686756341&w=576",
+    "Sprint Runner": "https://images.stockx.com/360/Alexander-McQueen-Sprint-Runner-Black-White/Images/Alexander-McQueen-Sprint-Runner-Black-White/Lv2/img01.jpg?dpr=2&h=384&q=57&updated_at=1711633500&w=576",
+    "Oversized Sneaker": "https://cdn.shopify.com/s/files/1/0603/3031/1875/files/main-square_7e9f50c9-e426-4b09-8198-6a6c3fea34c3_3840x.jpg?=75&v=1702347809",
   },
-
   "prada": {
     "Praxis": "https://www.prada.com/content/dam/pradabkg_products/2/2EE/2EE369/3LKIF0002/2EE369_3LKI_F0002_F_G000_SLS.jpg/_jcr_content/renditions/cq5dam.web.hebebed.1200.1200.jpg",
     "Linea Rossa America's Cup": "https://images.stockx.com/images/Prada-Americas-Cup-White-Silver-Red.jpg?bg=FFFFFF&dpr=3&fit=fill&h=384&q=41&trim=color&updated_at=1715183683&w=576",
@@ -75,17 +82,6 @@ const modelImages = {
     "Cloudswift 3": "https://images.ctfassets.net/hnk2vsx53n6l/79ZpYx3dhplulEZZlWnCtF/b91d8bd6a4bbb353a965f93affc90aee/la7hqptxvrpk4xt122uw.png?fm=webp",
     "Cloud 5": "https://www.centrumnordicwalking.pl/hpeciai/98ca591f5aee53034123b137405260bf/eng_pl_Men-shoes-On-Running-Cloud-5-All-White-16559_2.png",
     "Cloudmonster 2": "https://www.highsnobiety.com/static-assets/dato/1708641733-on-running-cloudmonster-2-shoe-4.jpg",
-  },
-  "alexander-mcqueen": {
-    "Larry Sneaker": "https://splendor-store-eg.com/wp-content/uploads/2024/04/IMG_%D9%A2%D9%A0%D9%A2%D9%A4%D9%A0%D9%A4%D9%A0%D9%A6_%D9%A0%D9%A6%D9%A0%D7%A1%D9%A1.jpg",
-    "Deck Plimsoll": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/109/204/290/original/1042557_01.jpg.jpeg?width=750",
-    "Court Trainer": "https://images.novelship.com/product/alexander_mcqueen_court_trainer__white_beige__7051_0_78597.jpeg?auto=compress&bg=FFFFFF&fit=fill&fm=webp&h=1200&pad=80&q=75&trim=color&w=1200",
-    "Hybrid Sneaker": "https://product.hstatic.net/200000456445/product/ucts_giay-nam-alexander-mcqueen-hybrid-sneaker-_black_-627225whz621071_c8c5956a01b141769cff429a9edb63c5.png",
-    "Oversized Runner": "https://sidekicks.co.uk/cdn/shop/files/Alexander-McQueen-Oversized-Runner-Optic-White-Black-Product.webp?v=1739755563",
-    "Tread Boot": "https://images.stockx.com/images/Alexander-McQueen-Tread-Slick-Boot-White-White-Product.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1738193358&w=700",
-    "Tread Slick": "https://images.stockx.com/360/Alexander-McQueen-Tread-Slick-Low-Lace-Up-White-White/Images/Alexander-McQueen-Tread-Slick-Low-Lace-Up-White-White/Lv2/img01.jpg?dpr=1&h=384&q=60&updated_at=1686756341&w=576",
-    "Sprint Runner": "https://images.stockx.com/360/Alexander-McQueen-Sprint-Runner-Black-White/Images/Alexander-McQueen-Sprint-Runner-Black-White/Lv2/img01.jpg?dpr=2&h=384&q=57&updated_at=1711633500&w=576",
-    "Oversized Sneaker": "https://cdn.shopify.com/s/files/1/0603/3031/1875/files/main-square_7e9f50c9-e426-4b09-8198-6a6c3fea34c3_3840x.jpg?=75&v=1702347809",
   },
   "gucci": {
     "Mac80": "https://images.stockx.com/images/Gucci-MAC80-Off-White.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1683836670&w=700",
