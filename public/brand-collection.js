@@ -1,5 +1,17 @@
 const modelImages = {
 
+  prada: {
+    "Monolith": "https://bordergara.com/cdn/shop/products/pr-2307-0014__1_800x.jpg?v=1689078698",
+    "Double Wheel": "https://bordergara.com/cdn/shop/products/pr-2306-0278__1_800x.jpg?v=1688381433",
+    "Wheel Re-Nylon": "https://st1.tsum.com/sig/bdf0df3512564f0d54b63acee8e11ad4/width/1526/i/e3/9a/4a/cf/e39a4acf-e480-313e-913e-26e30ab29fc0.jpg",
+    "Collision": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/060/794/377/original/4E3540_2OFM_F0002.png.png?background=255%2C255%2C255&type=webp"
+  },
+  "alexander-mcqueen": {
+    "Tread Slick": "https://images.stockx.com/360/Alexander-McQueen-Tread-Slick-Low-Lace-Up-White-White/Images/Alexander-McQueen-Tread-Slick-Low-Lace-Up-White-White/Lv2/img01.jpg?dpr=1&h=384&q=60&updated_at=1686756341&w=576",
+    "Sprint Runner": "https://images.stockx.com/360/Alexander-McQueen-Sprint-Runner-Black-White/Images/Alexander-McQueen-Sprint-Runner-Black-White/Lv2/img01.jpg?dpr=2&h=384&q=57&updated_at=1711633500&w=576"
+  },
+
+
   gucci: {
     "Mac80": "https://images.stockx.com/images/Gucci-MAC80-Off-White.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1683836670&w=700",
     "Run": "https://images.stockx.com/images/Gucci-Run-White-Black-Product.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1738617130&w=700",
