@@ -1,5 +1,20 @@
 const modelImages = {
 
+  nike: {
+    "Air Jordan 1": "https://cdn.shopify.com/s/files/1/0788/3869/4173/products/jordan-air-jordan-1-retro-high-og-heritage_17767833_43165768_2048.jpg?v=1706239601"
+  },
+  "air-jordan": {
+    "Jordan 1 Mid": "https://nohble.com/cdn/shop/files/AURORA_DQ8426-132_PHSLH000-2000.jpg?v=1712264260",
+    "Jordan Luka": "https://www.thestreets.de/_next/image?q=75&url=https%3A%2F%2Fbackend.thestreets.eu%2Fmedia%2Fcatalog%2Fproduct%2Fcache%2Fd184dcba75a873441633b9a309928c75%2Fa%2Fu%2Faurora-hf0806-103-phsrh000-1500_3jvmlvvmlraqtbg8.jpg&w=3840"
+  },
+  reebok: {
+    "BB 4000 II": "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100033316_SLC_eCom.jpg?v=1764595163"
+  },
+  vans: {
+    "Rowley XLT": "https://rollersnakes.co.uk/cdn/shop/files/vans-skate-rowley-xlt-25th-shoes-navy-gum-01.jpg?v=1731573842&width=1200"
+  },
+
+
   "on-running": {
     "Cloudboom Echo 3": "https://cdn.shopify.com/s/files/1/0129/6942/files/mens-on-cloudboom_echo_3-ss24-white_flame-m-g1-min.jpg?v=1722874254"
   },
