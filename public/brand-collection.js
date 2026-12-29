@@ -1,5 +1,21 @@
 const modelImages = {
 
+  puma: {
+    "Suede Classic": "https://asset.snipes.com/images/f_auto%2Cq_80%2Cd_fallback-sni.png/b_rgb%3Af8f8f8%2Cc_pad%2Cw_680%2Ch_680/if_md%3A%21is_ai_generated%21_eq_%21true%21/l_ai_icon/fl_layer_apply%2Cg_south_east%2Cw_24%2Cx_24%2Cy_24/if_end/dpr_1.0/02597681_1/puma-suede-classic-zwart-99687-1",
+    "Velocity Nitro 3": "https://thumblr.uniid.it/product/337612/37aab536e99f.jpg?format=webp&q=75&width=3840"
+  },
+  fila: {
+    "Disruptor II": "https://kicksecuador.com/cdn/shop/files/imgi_49_Name_280422.jpg?v=1771867695",
+    "Grant Hill 2": "https://images.novelship.com/product/fila_grant_hill_2__white_black_red__1bm00639-113_0_34345.jpeg?auto=compress&bg=FFFFFF&fit=fill&fm=webp&h=1200&pad=80&q=75&trim=color&w=1200",
+    "Ray Tracer": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/051/075/932/original/1RM01028_125.png.png?width=750"
+  },
+  converse: {
+    "Run Star Motion": "https://images-beta.laced.com/products/a1cc2f7d-3811-440a-b40c-90289e3dff2d.jpg?width=3840",
+    "Chuck 70 Low": "https://tikiroomskateboards.com/cdn/shop/files/converse-chuck-70-ox-tiki-room-skateboards-556377.jpg?v=1715115812",
+    "Chuck Taylor All Star High": "https://static.ftshp.digital/img/p/4/2/3/9/7/9/423979.jpg"
+  },
+
+
   nike: {
     "Air Max 90": "https://www.consortium.co.uk/media/catalog/product/cache/1/image/040ec09b1e35df139433887a97daa66f/n/i/nike-air-max-90-white-white-white-wolf-grey-cn8490-100_0002_2.jpg",
     "Air Max 95": "https://cdn.sneakersquad.nl/uploads/sneakers/HF0121-001.png?bg=FFF&fit=fill&fm=webp&h=1200&pad=40&signature=d33a1d20&trim=auto&trim-sd=1&v=1712159795&w=1200",
