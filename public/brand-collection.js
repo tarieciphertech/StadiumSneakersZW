@@ -1,4 +1,18 @@
 const modelImages = {
+
+  "new-balance": {
+    "550": "https://images-beta.laced.com/products/ce1e2d2e-fd62-421a-86d7-c8edfea2adf0.jpg?width=3840",
+    "574 Core": "https://www.beyondstore.fi/tuotekuvat/1200x1200/ml574evg_nb_02_i-dw_detail_main_lg-bgc-f1f1f1-layer-1-bgcolor-f1f1f1-blendMode-mult-scale-10-wid-1600-hei-1600-2.jpg",
+    "327": "https://images.novelship.com/product/new_balance_327__team_forest_green__ms327gb_0_46645.jpeg?auto=compress&bg=FFFFFF&fit=fill&fm=webp&h=1200&pad=80&q=75&trim=color&w=1200",
+    "Fresh Foam X 1080": "https://www.highsnobiety.com/static-assets/dato/1726854730-new-balance-fresh-foam-x-1080v14-sneaker-4.jpg"
+  },
+  "air-jordan": {
+    "Air Jordan 3": "https://www.sportchek.ca/api/v1/product/api/v1/product/image/77270713f?baseStoreId=SC&impolicy=mZoom&imwidth=640&lang=en_CA&subscription-key=c01ef3612328420c9f5cd9277e815a0e",
+    "Air Jordan 5": "https://images.laced.com/products/7a3205e0-9586-4823-ba31-54c0638b55ba.jpg?auto=format&fit=max&q=75&w=3840",
+    "Air Jordan 6": "https://media-www.sportchek.ca/product/div-05-footwear/dpt-80-footwear/sdpt-01-mens/334397698/nike-men-s-women-s-air-jordan-3-retro-basketball-shoes-3cdc1563-9860-4d38-a3d6-bc401f1fc315-jpgrendition.jpg",
+    "Air Jordan 12": "https://sneak.fi/cdn/shop/files/Sneak-Air-Jordan-12-Retro-Taxi-Flip-1.webp?v=1730207051&width=1080"
+  },
+
   "gucci": {
     "Rhyton": "https://media.gucci.com/style/DarkGray_Center_0_0_490x490/1625732106/680870_UMO00_9742_001_100_0000_Light-Mens-Gucci-100-Rhyton-sneaker.jpg",
     "Screener": "https://res-cms.gucci.cn/public-images/prod/resources/5465519Y9209666/5465519Y9209666_White_Center_0_0_2400x2400_1.jpg",
