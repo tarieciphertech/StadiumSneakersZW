@@ -250,7 +250,7 @@ const wa = model => 'https://wa.me/263775248275?text=' + encodeURIComponent(
 root.innerHTML = brand.models.map((model, index) => {
   const image = modelImages[brand.slug]?.[model];
   const photo = image
-    ? '<a class="photo" href="' + wa(model) + '"><img loading="lazy" src="' + image + '" alt="' + brand.name + ' ' + model + ' sneaker"></a>'
+    ? '<a class="photo" href="' + wa(model) + '"><img loading="eager" decoding="async" referrerpolicy="no-referrer" src="' + image + '" alt="' + brand.name + ' ' + model + ' sneaker" onerror="this.onerror=null;this.parentElement.classList.add(\'photo-placeholder\');this.parentElement.innerHTML=\'<span>PHOTO TEMPORARILY UNAVAILABLE</span>\';"></a>'
     : '<div class="photo photo-placeholder" role="img" aria-label="A verified ' + brand.name + ' ' + model + ' product photo is not available yet"><span>PRODUCT PHOTO<br>BEING VERIFIED</span></div>';
 
   return '<article class="card">' + photo +
