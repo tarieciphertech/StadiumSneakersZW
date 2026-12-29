@@ -1,4 +1,21 @@
 const modelImages = {
+  adidas: {
+    "Samba OG": "https://chicagocitysports.com/cdn/shop/files/UnisexadidasOriginalsSambaOGShoesCloudWhiteIE3439_1.jpg?v=1746547519&width=2400",
+    "Gazelle Indoor": "https://atmos.co.id/cdn/shop/files/atmosnew-2025-11-04T160527.697_1360x.png?v=1762247472",
+    "Campus 00s": "https://ninetimesskateshop.com/cdn/shop/files/CAMPUS00BW.jpg?v=1731615121&width=1445",
+    "Superstar": "https://theshoecity.co.za/cdn/shop/files/pixelcut-export-1729162200101.png?v=1746809671",
+    "Stan Smith": "https://2app.kicksonfire.com/kofapp/upload/events_master_images/ipad_adidas-stan-smith-white-green.jpg",
+    "Ultraboost 5": "https://www.misterrunning.com/images/2024-media-05/id8813_A.jpg",
+    "Forum Low": "https://shop.gqjapan.jp/cdn/shop/files/FY7756_11_FOOTWEAR_3D-Rendering_SideLateralLeftView_transparent.png?v=1741840084&width=1946",
+    "Adizero SL": "https://cdn11.bigcommerce.com/s-21x65e8kfn/images/stencil/original/products/62491/285372/ADI16615_1000_1__62016.1693555965.jpg"
+  },
+  "new-balance": {
+    "530": "https://nb.scene7.com/is/image/NB/u530klb_nb_02_i?%24dw_detail_main_lg%24=&bgc=f1f1f1&bgcolor=f1f1f1&blendMode=mult&hei=1600&layer=1&scale=10&wid=1600",
+    "1906R": "https://www.consortium.co.uk/media/catalog/product/cache/1/image/1000x/af097278c5db4767b0fe9bb92fe21690/n/e/new-balance-1906r-silver-metallic-black-sea-salt-m1906rer_0000_cat.jpg"
+  },
+  "under-armour": {
+    "Curry 11": "https://image.rakuten.co.jp/lustyle-arc/cabinet/09921709/09922691/09925186/curry11.jpg"
+  },
   nike: {
     "Air Force 1 '07": "https://nikeclprod.vtexassets.com/arquivos/ids/160793/CW2288_111_A_PREM.jpg?v=637654399803530000",
     "Air Max 90": "https://www.nike.qa/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw8c0c32d1/nk/d0b/2/d/a/6/e/d0b2da6e_42a0_4328_9ea1_89e81c2281bb.jpg",
