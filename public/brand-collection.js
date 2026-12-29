@@ -1,5 +1,21 @@
 const modelImages = {
 
+  asics: {
+    "GEL-1130": "https://www.buzzsneakers.rs/files/images/slike-proizvoda/media/120/1201B019-100/images/1201B019-100.jpg",
+    "GEL-Kayano 14": "https://uptown-store.fr/cdn/shop/files/6DE9C13C-BD30-4039-A09C-7D46509E9428.png?v=1737654441&width=1066",
+    "Novablast 5": "https://cdn.sportshop.com/catalog/product/1500/1500/1/9/199882_1.jpg?v=f3a896ea056ec8e4"
+  },
+  "on-running": {
+    "Cloud 6": "https://www.airstudio.co.za/cdn/shop/files/on_mens_cloud_6_white_white_main.png?v=1742212112&width=1920",
+    "Cloudsurfer": "https://runpacers.com/cdn/shop/products/Mens-On-Cloudsurfer_262b0933-3866-4a9a-b3c0-9cd328f46ad3.jpg?v=1679755117",
+    "Cloudswift 3": "https://images.ctfassets.net/hnk2vsx53n6l/79ZpYx3dhplulEZZlWnCtF/b91d8bd6a4bbb353a965f93affc90aee/la7hqptxvrpk4xt122uw.png?fm=webp"
+  },
+  salomon: {
+    "ACS Pro": "https://img.myshopline.com/image/store/1741074147875/L47448400-0-GHO-ACSPROMetal-Phantom-Arona-1.png?h=2000&w=2000",
+    "Speedcross 6": "https://www.holabirdsports.com/cdn/shop/files/042816_1.jpg?v=1738361316&width=2048"
+  },
+
+
   "air-jordan": {
     "Air Jordan 1 High": "https://cdn.shopify.com/s/files/1/0788/3869/4173/products/jordan-air-jordan-1-retro-high-og-heritage_17767833_43165768_2048.jpg?v=1706239601",
     "Air Jordan 3": "https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2023/02/goat-air-jordan-3-retro-white-cement-reimagined-release-date-3.jpg?cbr=1&fit=max&q=90&w=1260",
