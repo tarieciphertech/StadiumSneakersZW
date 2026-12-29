@@ -1,5 +1,18 @@
 const modelImages = {
 
+  "on-running": {
+    "Cloudboom Echo 3": "https://cdn.shopify.com/s/files/1/0129/6942/files/mens-on-cloudboom_echo_3-ss24-white_flame-m-g1-min.jpg?v=1722874254"
+  },
+  "alexander-mcqueen": {
+    "Larry Sneaker": "https://splendor-store-eg.com/wp-content/uploads/2024/04/IMG_%D9%A2%D9%A0%D9%A2%D9%A4%D9%A0%D9%A4%D9%A0%D9%A6_%D9%A0%D9%A6%D9%A0%D7%A1%D9%A1.jpg",
+    "Deck Plimsoll": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/109/204/290/original/1042557_01.jpg.jpeg?width=750",
+    "Court Trainer": "https://images.novelship.com/product/alexander_mcqueen_court_trainer__white_beige__7051_0_78597.jpeg?auto=compress&bg=FFFFFF&fit=fill&fm=webp&h=1200&pad=80&q=75&trim=color&w=1200",
+    "Hybrid Sneaker": "https://product.hstatic.net/200000456445/product/ucts_giay-nam-alexander-mcqueen-hybrid-sneaker-_black_-627225whz621071_c8c5956a01b141769cff429a9edb63c5.png",
+    "Oversized Runner": "https://sidekicks.co.uk/cdn/shop/files/Alexander-McQueen-Oversized-Runner-Optic-White-Black-Product.webp?v=1739755563",
+    "Tread Boot": "https://images.stockx.com/images/Alexander-McQueen-Tread-Slick-Boot-White-White-Product.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1738193358&w=700"
+  },
+
+
   prada: {
     "Monolith": "https://bordergara.com/cdn/shop/products/pr-2307-0014__1_800x.jpg?v=1689078698",
     "Double Wheel": "https://bordergara.com/cdn/shop/products/pr-2306-0278__1_800x.jpg?v=1688381433",
