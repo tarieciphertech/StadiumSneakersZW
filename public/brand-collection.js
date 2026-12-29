@@ -1,5 +1,20 @@
 const modelImages = {
 
+  converse: {
+    "Run Star Hike": "https://8f08a8-hoss.akinoncloud.com/products/2021/02/05/296117/10b030b3-2c24-4d8f-bf68-4a0d23e073cc_size2010x2010_cropCenter.jpg",
+    "Chuck Taylor Lift": "https://www.converse.sg/media/catalog/product/0/8/0883-CON560251C000006-1.jpg",
+    "Chuck Taylor All Star Low": "https://www.converse.gr/media/catalog/product/m/9/m9166_a_107x1_2.jpg"
+  },
+  reebok: {
+    "Answer IV": "https://extrabutterny.com/cdn/shop/products/G55111-1.jpg?v=1622056938",
+    "Question Mid": "https://i.ebayimg.com/images/g/Bt8AAOSwGwNjZUSL/s-l1600.jpg"
+  },
+  fila: {
+    "Original Fitness": "https://images.novelship.com/product/fila_original_fitness__white__11f16lt-150_0_31726.jpeg",
+    "FX-100": "https://cdn.sportmaster.ru/upload/mdm/media_content/resize/d26/768_1024_4bb6/73862460299.jpg"
+  },
+
+
   vans: {
     "Slip-On": "https://ninetimesskateshop.com/cdn/shop/products/ezgif.com-gif-maker_17.jpg?v=1643671218",
     "Authentic": "https://sizeer.ro/media/cache/gallery/rc/5o8inpxi/vans-authentic-barbati-sneakers-negru-vn000ee3blk1.jpg",
