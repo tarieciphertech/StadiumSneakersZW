@@ -1,5 +1,21 @@
 const modelImages = {
 
+  asics: {
+    "GEL-Kayano 31": "https://www.fit2run.com/cdn/shop/files/1011B867_400_SR_RT_GLB_PNG_1280x1280-PNG.png?v=1721663180&width=1200",
+    "GEL-Nimbus 27": "https://www.sportvision.cz/files/thumbs/files/images/slike_proizvoda/media/101/1011B958-400/images/thumbs_800/1011B958-400_800_800px.jpg",
+    "GT-2000 13": "https://cdn.shopify.com/s/files/1/0603/3031/1875/files/1_792a2bfb-b7af-497d-abde-ace433b82a5f_1080x.jpg?=75&v=1729477551"
+  },
+  "new-balance": {
+    "9060": "https://static.luck-d.com/product/3775/main_carousel/NEW_BALANCE_9060_SEA_SALT_WHITE_U9060ECA_38767.jpg",
+    "327": "https://images.laced.com/products/5a15f957-bbdb-4dab-93a3-4c9453d01937.jpg?fill=solid&fit=fill&h=630&w=1200",
+    "Fresh Foam X 1080": "https://newbalance.ch/cdn/shop/files/6709227b-c799-4eb0-9b6c-68c5ff8baa6f.png?v=1768550963&width=1024"
+  },
+  reebok: {
+    "Classic Leather": "https://intersport-de.imgdn.net/fsi/server?effects=Pad%28cc%2Cffffff%29%2CMatte%28FFFFFF%29&height=800&source=marktplatz%2Fproduktiv%2F142%2FGY0953%2FGY0953_000_BILD01_20211216.jpg&type=image&width=800",
+    "Workout Plus": "https://images.footlocker.com/is/image/EBFL2/10255986?fmt=png-alpha&hei=410&wid=474"
+  },
+
+
   yeezy: {
     "Boost 350 V2": "https://www.kershkicks.co.uk/cdn/shop/files/8a8ab243-e714-4d27-bdcb-4150b613f9cd_jpg.webp?v=1745404086",
     "Boost 700": "https://vuoplug.fi/cdn/shop/files/img01_917e6ae1-2fa5-4e60-88a9-b266246647e6.webp?v=1773424096&width=1118",
