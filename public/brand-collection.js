@@ -1,5 +1,23 @@
 const modelImages = {
 
+  yeezy: {
+    "Boost 350 V2": "https://www.kershkicks.co.uk/cdn/shop/files/8a8ab243-e714-4d27-bdcb-4150b613f9cd_jpg.webp?v=1745404086",
+    "Boost 700": "https://vuoplug.fi/cdn/shop/files/img01_917e6ae1-2fa5-4e60-88a9-b266246647e6.webp?v=1773424096&width=1118",
+    "Foam Runner": "https://content.deadstock.de/media/pages/uploads/2023/07/48e0c31f15-1731408471/adidas-yeezy-foam-runner-stone-salt-gv6840-deadstock-1-900x.webp",
+    "Slide": "https://flowerkickz.gr/cdn/shop/files/flowerkickz-Yeezy_Slide_Dark_Onyx-ID5103_cb81036b-0b82-4545-9cd3-51bc955d174b.jpg?v=1733114339&width=1445"
+  },
+  gucci: {
+    "Ace": "https://media.gucci.com/style/DarkGray_Center_0_0_1200x1200/1682097367/757892_AACAG_9055_001_100_0000_Light--Mens-Gucci-Ace-sneaker-with-Web.jpg"
+  },
+  prada: {
+    "America's Cup": "https://images.stockx.com/images/Prada-Americas-Cup-White-Silver.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1674652893&w=700"
+  },
+  balenciaga: {
+    "Triple S": "https://images.stockx.com/images/Balenciaga-Triple-S-Grey-2018-Reissue-Product.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1738193358&w=700",
+    "Track": "https://images.stockx.com/images/Balenciaga-Track-White-Product.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1698095365&w=700"
+  },
+
+
   adidas: {
     "Spezial": "https://assets.footlocker.com/is/image/FLDM/4576320_01?bfc=on&fmt=webp-alpha&hei=500&wid=500",
     "Superstar": "https://static.ticimax.cloud/37646/uploads/urunresimleri/buyuk/adidas-superstar-gunluk-spor-ayakkabi-3-3018.jpg"
