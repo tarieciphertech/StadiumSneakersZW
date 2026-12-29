@@ -1,5 +1,11 @@
 const modelImages = {
 
+  prada: {
+    "Praxis": "https://www.prada.com/content/dam/pradabkg_products/2/2EE/2EE369/3LKIF0002/2EE369_3LKI_F0002_F_G000_SLS.jpg/_jcr_content/renditions/cq5dam.web.hebebed.1200.1200.jpg",
+    "Linea Rossa America's Cup": "https://images.stockx.com/images/Prada-Americas-Cup-White-Silver-Red.jpg?bg=FFFFFF&dpr=3&fit=fill&h=384&q=41&trim=color&updated_at=1715183683&w=576"
+  },
+
+
   nike: {
     "Air Jordan 1": "https://cdn.shopify.com/s/files/1/0788/3869/4173/products/jordan-air-jordan-1-retro-high-og-heritage_17767833_43165768_2048.jpg?v=1706239601"
   },
