@@ -1,5 +1,19 @@
 const modelImages = {
 
+  vans: {
+    "Slip-On": "https://ninetimesskateshop.com/cdn/shop/products/ezgif.com-gif-maker_17.jpg?v=1643671218",
+    "Authentic": "https://sizeer.ro/media/cache/gallery/rc/5o8inpxi/vans-authentic-barbati-sneakers-negru-vn000ee3blk1.jpg",
+    "Half Cab": "https://www.daddiesboardshop.com/cdn/shop/products/194901610212-1_1280x.jpg?v=1624039260",
+    "Knu Skool": "https://cdn.media.amplience.net/i/frasersdev/11101203_o_a4.jpg?v=20240417082012"
+  },
+  skechers: {
+    "Arch Fit 2.0": "https://skechers.fi/cdn/shop/files/521884_232700BBK_1.jpg?v=1734513335",
+    "GO WALK Flex": "https://www.skechers.in/on/demandware.static/-/Sites-skechers_india/default/dw5b13257e/images/large/216481-1.jpg",
+    "Slip-ins Summits": "https://media.schuhe-lueke.com/shop/images/product/238/aussenseite/aussenseite_2330090118.jpg?width=1120",
+    "Afterburn": "https://i5.walmartimages.com/asr/3c46aebe-52ef-448b-973f-999d1ae62fbf.6474fa1f48693fa25688583f38062922.jpeg"
+  },
+
+
   adidas: {
     "NMD_R1": "https://static.qns.digital/img/p/1/1/5/6/3/5/4/1156354.jpg"
   },
