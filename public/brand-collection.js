@@ -1,5 +1,20 @@
 const modelImages = {
 
+  asics: {
+    "GEL-Quantum 360": "https://shoegrab.com.au/cdn/shop/files/ShoeGrab_AsicsQuantum3601BlackBlack001_1024x1024.png?v=1764537615",
+    "GEL-Cumulus 26": "https://www.sportsdirect.com/images/imgzoom/21/21257203_xxl.jpg"
+  },
+  salomon: {
+    "Sense Ride 5": "https://img.myshopline.com/image/store/1732590537176/c44ff4e0b7614abd8c374627295bb1de_1445x.png?h=850&q=80&w=850",
+    "Thundercross": "https://salomon.co.nz/cdn/shop/files/L47523100_8_GHO_THUNDERCROSS_Safari_SulphurSpring_Black_1024x1024.png?v=1704340553"
+  },
+  "under-armour": {
+    "Curry 12": "https://sullyssports.com/cdn/shop/files/6000736-001_1800x1800.jpg?v=1765560745",
+    "HOVR Phantom 3": "https://www.cosmossport.gr/2796169/under-armour-ua-hovr-phantom-3-se.jpg",
+    "Infinite Pro": "https://www.bfgcdn.com/1500_1500_90/023-1738/under-armour-ua-infinite-pro-running-shoes-detail-6.jpg"
+  },
+
+
   "new-balance": {
     "550": "https://images-beta.laced.com/products/ce1e2d2e-fd62-421a-86d7-c8edfea2adf0.jpg?width=3840",
     "574 Core": "https://www.beyondstore.fi/tuotekuvat/1200x1200/ml574evg_nb_02_i-dw_detail_main_lg-bgc-f1f1f1-layer-1-bgcolor-f1f1f1-blendMode-mult-scale-10-wid-1600-hei-1600-2.jpg",
