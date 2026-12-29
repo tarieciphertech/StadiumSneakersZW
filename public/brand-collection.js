@@ -1,5 +1,21 @@
 const modelImages = {
 
+  adidas: {
+    "Stan Smith": "https://thumblr.uniid.it/product/195727/a5f80cff0250.jpg?format=webp&q=75&width=1920",
+    "Forum Low": "https://cdnya.proimagescdn.ru/images/bimages/1370/FY7755-E_1.jpg"
+  },
+  "new-balance": {
+    "990v6": "https://newbalance.ua/img/photos/photo44947.jpg",
+    "993": "https://sitem.ssgcdn.com/09/97/30/item/1000481309709_i1_750.jpg"
+  },
+  puma: {
+    "MB.03": "https://cdn.shopify.com/s/files/1/0603/3031/1875/files/main-square_7108d153-85c8-4493-99b1-7a450c0ca5a7_x480.jpg?v=1715747928&w=384"
+  },
+  fila: {
+    "MB": "https://i.ebayimg.com/images/g/SOUAAOSwjV1h6H0-/s-l1200.png"
+  },
+
+
   converse: {
     "Run Star Hike": "https://8f08a8-hoss.akinoncloud.com/products/2021/02/05/296117/10b030b3-2c24-4d8f-bf68-4a0d23e073cc_size2010x2010_cropCenter.jpg",
     "Chuck Taylor Lift": "https://www.converse.sg/media/catalog/product/0/8/0883-CON560251C000006-1.jpg",
