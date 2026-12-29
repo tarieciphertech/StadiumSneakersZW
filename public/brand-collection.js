@@ -1,4 +1,18 @@
 const modelImages = {
+
+  "under-armour": {
+    "Charged Assert 10": "https://i5.walmartimages.com/seo/Under-Armour-Charged-Assert-10-Men-s-Running-Shoes-Color-Black-Black-Black-Size-8-5_37b31bb9-69ff-4827-b714-adf35149f5b5.749fe8c0ca196a1499e3fd63df2ad389.jpeg",
+    "TriBase Reign 6": "https://cdn.shopify.com/s/files/1/0603/3031/1875/files/4_ff59968c-7fbf-4e82-b8c9-1e60f40a0268_1080x.jpg?=75&v=1716978571",
+    "Flow Velociti Wind 2": "https://cdn11.bigcommerce.com/s-21x65e8kfn/images/stencil/original/products/60412/253693/UND8691_1000_9__00040.1688624548.jpg",
+    "Spawn 6": "https://d9k6g0fi21yil.cloudfront.net/209-3027769-300_01.jpg",
+    "SlipSpeed": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/088/052/115/original/3026197_101.png.png?width=750",
+    "Surge 4": "https://maheugosport.com/cdn/shop/files/3027000-301-SURGE-4-ESPADRILLE-HOMME-UNDER-ARMOUR-MAHEU-GO-SPORT-MARINE-OD-GREEN-VERT-COTE.png"
+  },
+  vans: {
+    "Sk8-Hi": "https://waterboyz.com/cdn/shop/products/175805177_1080x.jpg?v=1676305824",
+    "Era": "https://global.cdn.magazord.com.br/distritostreetwear/img/2022/09/produto/577/tenis-vans-era-black-white-png-3.png?ims=600x600"
+  },
+
   "skechers": {
     "Max Cushioning Elite": "https://www.sneakers4u.nl/img/images/2022/09/19/17693_BBK_F-scaled.jpg",
     "GO RUN Consistent": "https://www.sneakers4u.nl/img/images/2023/03/01/220034_GYNV_F-scaled.jpg",
