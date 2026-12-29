@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 210" role="img" aria-labelledby="title">
+<title id="title">Stadium Sneakers ZW</title>
+<g fill="#050505" font-family="Arial Black, Impact, sans-serif" font-style="italic" font-weight="900" letter-spacing="-7">
+<text x="8" y="91" font-size="116" textLength="580" lengthAdjust="spacingAndGlyphs">STADIUM</text>
+<text x="8" y="190" font-size="104" textLength="520" lengthAdjust="spacingAndGlyphs">SNEAKERS</text>
+</g>
+<ellipse cx="568" cy="151" rx="48" ry="35" fill="none" stroke="#050505" stroke-width="5"/>
+<text x="568" y="164" text-anchor="middle" fill="#050505" font-family="Arial Black, Impact, sans-serif" font-size="34" font-weight="900" font-style="italic">ZW</text>
+</svg>
