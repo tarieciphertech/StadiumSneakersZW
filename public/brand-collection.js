@@ -1,5 +1,22 @@
 const modelImages = {
 
+  adidas: {
+    "NMD_R1": "https://static.qns.digital/img/p/1/1/5/6/3/5/4/1156354.jpg"
+  },
+  asics: {
+    "GEL-NYC": "https://sneakerpolitics.com/cdn/shop/files/Sneaker-Politics-ASICS-GELNYC-1203A383.109-WB-1.jpg?v=1755289634",
+    "Japan S": "https://d9k6g0fi21yil.cloudfront.net/8-1191A163_100_01.jpg"
+  },
+  reebok: {
+    "Zig Kinetica": "https://static.ftshp.digital/img/p/3/8/1/8/1/1/381811.jpg",
+    "Floatzig 1": "https://reebok.com.ar/cdn/shop/files/RBK1100206728-1.jpg?v=1756497967"
+  },
+  puma: {
+    "Rider FV": "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_600%2Ch_600/global/387672/14/sv01/fnd/GBR/fmt/png/Rider-FV-Sneakers",
+    "Slipstream": "https://images.puma.net/images/391763/02/sv01/fnd/BRA/w/2000/h/2000/"
+  },
+
+
   nike: {
     "Air Force 1 '07": "https://bdgastore.com/cdn/shop/files/NikeNIKEAIRFORCE1_07WHITEWHITE10.5CW2288-111_1_grande.jpg?v=1683580720",
     "Dunk Low": "https://static.sneakerjagers.com/products/660x660/251380.jpg",
