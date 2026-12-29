@@ -1,5 +1,23 @@
 const modelImages = {
 
+  nike: {
+    "Air Force 1 '07": "https://bdgastore.com/cdn/shop/files/NikeNIKEAIRFORCE1_07WHITEWHITE10.5CW2288-111_1_grande.jpg?v=1683580720",
+    "Dunk Low": "https://static.sneakerjagers.com/products/660x660/251380.jpg",
+    "Pegasus 41": "https://cdn.hiconsumption.com/wp-content/uploads/2024/06/Nike-Pegasus-41-0-Hero.jpg"
+  },
+  puma: {
+    "Clyde": "https://feature.com/cdn/shop/files/Puma-Clyde-PRM---Frosted-Ivory-White-391134-01-07-30-23-Feature-KN.jpg?v=1690754610",
+    "Cali Dream": "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Ce_sharpen%3A95%2Cw_2000%2Ch_2000/global/392730/21/sv01/fnd/PER/fmt/png/Zapatillas-Cali-Dream-Leather-para-mujer"
+  },
+  converse: {
+    "One Star Pro": "https://akn-converse.a-cdn.akinoncloud.com/products/2024/07/17/57252/f09e0397-f08b-4acd-8a61-7b1ee1bc9387.jpg",
+    "CONS Louie Lopez": "https://www.consortium.co.uk/media/catalog/product/cache/1/image/1000x/af097278c5db4767b0fe9bb92fe21690/c/o/converse-cons-louie-lopez-pro-ox-black-white-gum-167618c-cat.jpg"
+  },
+  fila: {
+    "Oakmont TR": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/043/912/455/original/1JM00845_053.png.png?width=750"
+  },
+
+
   asics: {
     "GEL-Kayano 31": "https://www.fit2run.com/cdn/shop/files/1011B867_400_SR_RT_GLB_PNG_1280x1280-PNG.png?v=1721663180&width=1200",
     "GEL-Nimbus 27": "https://www.sportvision.cz/files/thumbs/files/images/slike_proizvoda/media/101/1011B958-400/images/thumbs_800/1011B958-400_800_800px.jpg",
