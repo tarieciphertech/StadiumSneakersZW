@@ -1,5 +1,20 @@
 const modelImages = {
 
+  "air-jordan": {
+    "Air Jordan 1 High": "https://cdn.shopify.com/s/files/1/0788/3869/4173/products/jordan-air-jordan-1-retro-high-og-heritage_17767833_43165768_2048.jpg?v=1706239601",
+    "Air Jordan 3": "https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2023/02/goat-air-jordan-3-retro-white-cement-reimagined-release-date-3.jpg?cbr=1&fit=max&q=90&w=1260",
+    "Air Jordan 4": "https://theshoecity.co.za/cdn/shop/files/pixelcut-export-1706674881941.jpg?v=1752000312&width=1946",
+    "Air Jordan 5": "https://image-raw.reversible.com/raw_images/704c586a97d50756a7a4e8c00e7e086d0596d7677b7ca29fff5219e73a26fe0c"
+  },
+  hoka: {
+    "Speedgoat 6": "https://media.au.hoka.com/cdn-cgi/image/fit%3Dscale-down%2Cf%3Dauto%2Cw%3D1280/products/c55265cb-8a20-438e-80d9-f44208651ee2/92b88479/1147791-osh_osh_06.jpg"
+  },
+  salomon: {
+    "XT-6": "https://media.sivasdescalzo.com/media/catalog/product/L/4/L413951_sivasdescalzo-SALOMON-XT-6_ADVANCED-1615821532-1.jpg",
+    "XT-4 OG": "https://salomon.jp/cdn/shop/files/L49187100_0_GHO_XT-4OG_White_LunarRock_NightSky_400x.png?v=1768373314"
+  },
+
+
   puma: {
     "Palermo": "https://images.puma.net/images/396463/11/sv01/fnd/UKR/",
     "RS-X": "https://static.stileo.it/img/800x800bt/463172070.jpg",
