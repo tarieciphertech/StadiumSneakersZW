@@ -1,5 +1,19 @@
 const modelImages = {
 
+  hoka: {
+    "Bondi 9": "https://rev.com.my/cdn/shop/files/1162011-WGRT-01.jpg?v=1757411047&width=1214",
+    "Challenger 7": "https://dms.deckers.com/hoka/image/upload/f_auto%2Cq_auto%2Cdpr_auto/b_rgb%3Af7f7f9/w_1650/v1735139558/1134497-MRZ_1.png?_s=RAABAB0",
+    "Rincon 4": "https://www.trailrunnerstore.com/cdn/shop/files/1155130-BHCM_1.jpg?v=1753219064",
+    "Rocket X 2": "https://infinityrun.ro/image/cache/catalog/HOKA/1127927-YZC_1-1000x1000.png"
+  },
+  "on-running": {
+    "Cloudrunner 2": "https://www.fit2run.com/cdn/shop/files/3WE10132400-cloudrunner_2-ss24-undyed_sand_1_cac364d9-4d6c-4e69-bc69-5c218134b01f.png?v=1750946611&width=1200",
+    "Cloud X 4": "https://images.ctfassets.net/hnk2vsx53n6l/4cjpGQqGROz1aLILZWBIOG/8ab5ff7b4e4022026a94c72cc2c94f91/c535abb21da30b613540fda5a35c2ee5069aeebf.png",
+    "Cloudtilt": "https://runnershubleb.com/cdn/shop/files/36438b1ff6bded511e9fcdc31297d9e836ede5ef.avif?v=1763160824&width=1206",
+    "Cloudnova Form": "https://images.ctfassets.net/hnk2vsx53n6l/1rJpj6NuXYqVwbNWJJYr82/5630bcafce512507af307203aa3a146a/e309343b1b88e3e27025ab25d333efea304dd9a3.png?fm=webp"
+  },
+
+
   adidas: {
     "Stan Smith": "https://thumblr.uniid.it/product/195727/a5f80cff0250.jpg?format=webp&q=75&width=1920",
     "Forum Low": "https://cdnya.proimagescdn.ru/images/bimages/1370/FY7755-E_1.jpg"
