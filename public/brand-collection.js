@@ -1,4 +1,9 @@
 const modelImages = {
+
+  "alexander-mcqueen": {
+    "Hike Sneaker": "https://cdn.clothbase.com/uploads/faaeb3a7-3c19-498d-8f00-74fdb8fbdfc3/image.jpg"
+  },
+
   "prada": {
     "Praxis": "https://www.prada.com/content/dam/pradabkg_products/2/2EE/2EE369/3LKIF0002/2EE369_3LKI_F0002_F_G000_SLS.jpg/_jcr_content/renditions/cq5dam.web.hebebed.1200.1200.jpg",
     "Linea Rossa America's Cup": "https://images.stockx.com/images/Prada-Americas-Cup-White-Silver-Red.jpg?bg=FFFFFF&dpr=3&fit=fill&h=384&q=41&trim=color&updated_at=1715183683&w=576",
