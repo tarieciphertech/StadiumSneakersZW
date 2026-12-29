@@ -1,5 +1,19 @@
 const modelImages = {
 
+  yeezy: {
+    "Boost 700 V2": "https://www.shoebacca.com/cdn/shop/files/FU7914_1l.jpg?v=1771832401",
+    "Boost 380": "https://d2cva83hdk3bwc.cloudfront.net/adidas-yeezy-boost-380-mist-1.jpg",
+    "500": "https://whatsyoursize.co.uk/cdn/shop/products/adidas-yeezy-500-ash-grey-GX3607_1_1350x1350_00f9c557-0557-4872-9964-aa18f6953aeb-880568.png?v=1705079168",
+    "700 V3": "https://www.shoebacca.com/cdn/shop/files/ID1674_1l.jpg?v=1772986793",
+    "450": "https://www.crepslocker.com/cdn/shop/files/adidas-yeezy-450-resin-gy4110-side.jpg?v=1689202129",
+    "QNTM": "https://images-beta.laced.com/products/489c1cd2-b00a-4132-8345-0da8cc386bac.jpg?width=3840"
+  },
+  salomon: {
+    "Aero Glide 2": "https://tshop.r10s.jp/neoglobe/cabinet/salomon/l47573900.jpg",
+    "Alphacross 5": "https://salomonsports.co.za/cdn/shop/files/473131F.jpg?v=1747297884&width=2000"
+  },
+
+
   asics: {
     "GEL-Quantum 360": "https://shoegrab.com.au/cdn/shop/files/ShoeGrab_AsicsQuantum3601BlackBlack001_1024x1024.png?v=1764537615",
     "GEL-Cumulus 26": "https://www.sportsdirect.com/images/imgzoom/21/21257203_xxl.jpg"
