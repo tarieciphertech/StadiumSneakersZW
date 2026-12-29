@@ -1,5 +1,21 @@
 const modelImages = {
 
+  adidas: {
+    "Spezial": "https://assets.footlocker.com/is/image/FLDM/4576320_01?bfc=on&fmt=webp-alpha&hei=500&wid=500",
+    "Superstar": "https://static.ticimax.cloud/37646/uploads/urunresimleri/buyuk/adidas-superstar-gunluk-spor-ayakkabi-3-3018.jpg"
+  },
+  hoka: {
+    "Transport": "https://dms.deckers.com/hoka/image/upload/f_auto%2Cq_40%2Cdpr_2/w_414/v1732123191/1123153-SSSC_1.png?_s=RAABAB0",
+    "Gaviota 5": "https://gearheadoutfitters.com/cdn/shop/files/1127929-DHN_1_f4327970-1566-4963-b154-7ae76f2520c6_1200x.jpg?v=1738013187",
+    "Mach 6": "https://www.thompsonshoeswaverly.com/v/vspfiles/photos/1147790-WNL-2.png",
+    "Arahi 7": "https://www.fit2run.com/cdn/shop/files/M1147850-OKB_1.png?v=1721663969&width=1200"
+  },
+  salomon: {
+    "XA Pro 3D": "https://salomonsports.co.za/cdn/shop/files/475833.jpg?v=1721652035",
+    "X Ultra 4": "https://salomon.co.kr/cdn/shop/products/L41385600_0_GHO_XULTRA4_1200x1200.png?v=1675816125"
+  },
+
+
   puma: {
     "Suede Classic": "https://asset.snipes.com/images/f_auto%2Cq_80%2Cd_fallback-sni.png/b_rgb%3Af8f8f8%2Cc_pad%2Cw_680%2Ch_680/if_md%3A%21is_ai_generated%21_eq_%21true%21/l_ai_icon/fl_layer_apply%2Cg_south_east%2Cw_24%2Cx_24%2Cy_24/if_end/dpr_1.0/02597681_1/puma-suede-classic-zwart-99687-1",
     "Velocity Nitro 3": "https://thumblr.uniid.it/product/337612/37aab536e99f.jpg?format=webp&q=75&width=3840"
