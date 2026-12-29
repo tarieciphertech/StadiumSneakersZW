@@ -1,5 +1,18 @@
 const modelImages = {
 
+  balenciaga: {
+    "Track 2": "https://images.stockx.com/images/Balenciaga-Track-2-White-Product.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1687415504&w=700",
+    "Phantom": "https://images.novelship.com/product/1683621981660_Balenciaga0.jpeg?auto=compress&bg=FFFFFF&fit=fill&fm=webp&h=1200&pad=80&q=75&trim=color&w=1200",
+    "Defender": "https://images.stockx.com/360/Balenciaga-Defender-Black-W/Images/Balenciaga-Defender-Black-W/Lv2/img01.jpg?auto=compress&dpr=3&fm=webp&h=320&q=41&updated_at=1666769121&w=480",
+    "Tyrex": "https://images.stockx.com/images/Balenciaga-Tyrex-Triple-Black-Product.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1753477507&w=700",
+    "Paris Sneaker": "https://cdn.sneakers123.com/release/16312167/balenciaga-paris-s-size-43-688754-w3rc2-1090.jpg"
+  },
+  gucci: {
+    "GG Tennis 1977": "https://media.gucci.com/style/DarkGray_Center_0_0_980x980/1659632403/606110_HVK20_9766_001_100_0000_Light-womens-gucci-tennis-1977-sneaker.jpg",
+    "Re-Web": "https://media.gucci.com/style/DarkGray_Center_0_0_2400x2400/1704994349/785452_AADHW_9573_001_100_0000_Light.jpg"
+  },
+
+
   "under-armour": {
     "Charged Assert 10": "https://i5.walmartimages.com/seo/Under-Armour-Charged-Assert-10-Men-s-Running-Shoes-Color-Black-Black-Black-Size-8-5_37b31bb9-69ff-4827-b714-adf35149f5b5.749fe8c0ca196a1499e3fd63df2ad389.jpeg",
     "TriBase Reign 6": "https://cdn.shopify.com/s/files/1/0603/3031/1875/files/4_ff59968c-7fbf-4e82-b8c9-1e60f40a0268_1080x.jpg?=75&v=1716978571",
