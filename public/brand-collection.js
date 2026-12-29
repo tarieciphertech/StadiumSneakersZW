@@ -1,5 +1,21 @@
 const modelImages = {
 
+  skechers: {
+    "Max Cushioning Elite": "https://www.sneakers4u.nl/img/images/2022/09/19/17693_BBK_F-scaled.jpg",
+    "GO RUN Consistent": "https://www.sneakers4u.nl/img/images/2023/03/01/220034_GYNV_F-scaled.jpg",
+    "Uno - Night Shades": "https://www.nsport.ba/UserFiles/products/big/03/22/zenske-patike-skechers-uno---night-shades-73667-PUR.jpg"
+  },
+  fila: {
+    "Memory Workshift": "https://www.jdsports.cy/2868063-product_horizontal/fila-memory-workshift-footwear.jpg",
+    "Electrove 2": "https://d12pyt3j061pk9.cloudfront.net/images/detailed/813/5RM02200-166_1.webp?t=1693924575",
+    "Casim": "https://www.cosmossport.cy/2933270-product_large/fila-heritage-casim.jpg"
+  },
+  vans: {
+    "Skate Old Skool": "https://anchorskate.com/html/upload/save_image/1004123532_651cdd8424f78.jpeg",
+    "Ultrarange Neo VR3": "https://atlasstoked.com/153295-large_default/zapatillas-vans-ultrarange-neo-vr3-black-white-949575.jpg"
+  },
+
+
   yeezy: {
     "Boost 700 V2": "https://www.shoebacca.com/cdn/shop/files/FU7914_1l.jpg?v=1771832401",
     "Boost 380": "https://d2cva83hdk3bwc.cloudfront.net/adidas-yeezy-boost-380-mist-1.jpg",
