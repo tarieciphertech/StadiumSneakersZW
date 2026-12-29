@@ -1,5 +1,23 @@
 const modelImages = {
 
+  gucci: {
+    "Rhyton": "https://media.gucci.com/style/DarkGray_Center_0_0_490x490/1625732106/680870_UMO00_9742_001_100_0000_Light-Mens-Gucci-100-Rhyton-sneaker.jpg",
+    "Screener": "https://res-cms.gucci.cn/public-images/prod/resources/5465519Y9209666/5465519Y9209666_White_Center_0_0_2400x2400_1.jpg"
+  },
+  prada: {
+    "Downtown": "https://cdn.media.amplience.net/i/harryrosen/20168323070",
+    "Cloudbust Thunder": "https://bordergara.com/cdn/shop/products/tz-2212-0021.jpg?v=1671100751"
+  },
+  balenciaga: {
+    "Speed Trainer": "https://images-beta.laced.com/products/97815191-92c1-4a6d-a8c2-c74be23fe2de.jpg?width=3840",
+    "Runner": "https://images.stockx.com/images/Balenciaga-Runner-White-Black-Gradient-Product.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1738193358&w=700",
+    "3XL": "https://balenciaga.dam.kering.com/asset/22b70ea8-0384-45eb-bd3f-5faa74158487/Large/734731W3XLX1080_L.jpg?v=5"
+  },
+  "alexander-mcqueen": {
+    "Oversized Sneaker": "https://cdn.shopify.com/s/files/1/0603/3031/1875/files/main-square_7e9f50c9-e426-4b09-8198-6a6c3fea34c3_3840x.jpg?=75&v=1702347809"
+  },
+
+
   "air-jordan": {
     "Air Jordan 1 Low": "https://www.nike.com.kw/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dweedb7cb9/nk/ab3/e/c/8/1/9/ab3ec819_7808_4cd8_ba1c_b1e9386c8540.jpg"
   },
