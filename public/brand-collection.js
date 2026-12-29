@@ -1,5 +1,17 @@
 const modelImages = {
 
+  "air-jordan": {
+    "Air Jordan 1 Low": "https://www.nike.com.kw/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dweedb7cb9/nk/ab3/e/c/8/1/9/ab3ec819_7808_4cd8_ba1c_b1e9386c8540.jpg"
+  },
+  adidas: {
+    "Forum Low": "https://f.fcdn.app/imgs/bca22c/www.sportmarket.com.uy/smaruy/47b2/original/catalogo/ADFY7756_2456_1/2000-2000/championes-adidas-de-hombre-forum-low-adfy7756-white-team-royal-blue.jpg"
+  },
+  puma: {
+    "Velocity Nitro 3": "https://www.dexter.com.ar/on/demandware.static/-/Sites-365-dabra-catalog/default/dw8acd66ab/products/PU310054-01/PU310054-01-1.JPG",
+    "Deviate Nitro 3": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/110/708/699/original/309707_22.png.png?width=750"
+  },
+
+
   hoka: {
     "Bondi 9": "https://rev.com.my/cdn/shop/files/1162011-WGRT-01.jpg?v=1757411047&width=1214",
     "Challenger 7": "https://dms.deckers.com/hoka/image/upload/f_auto%2Cq_auto%2Cdpr_auto/b_rgb%3Af7f7f9/w_1650/v1735139558/1134497-MRZ_1.png?_s=RAABAB0",
