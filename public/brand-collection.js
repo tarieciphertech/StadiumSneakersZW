@@ -1,5 +1,18 @@
 const modelImages = {
 
+  nike: {
+    "Air Max 90": "https://www.consortium.co.uk/media/catalog/product/cache/1/image/040ec09b1e35df139433887a97daa66f/n/i/nike-air-max-90-white-white-white-wolf-grey-cn8490-100_0002_2.jpg",
+    "Air Max 95": "https://cdn.sneakersquad.nl/uploads/sneakers/HF0121-001.png?bg=FFF&fit=fill&fm=webp&h=1200&pad=40&signature=d33a1d20&trim=auto&trim-sd=1&v=1712159795&w=1200",
+    "Air Max 97": "https://eg.mojaa.com/cdn/shop/files/921826-101-PHSRH000.jpg?v=1757329610",
+    "Dunk High": "https://hypedeconomy.co.uk/cdn/shop/products/uni-red-1.png?v=1639411714&width=1080",
+    "Vomero 5": "https://atmospink.co.id/cdn/shop/files/AtmosCleanBg_95_1360x.png?v=1721618651"
+  },
+  adidas: {
+    "Gazelle Indoor": "https://www.superkicks.in/cdn/shop/files/1_47_94cd7f99-0551-4d9a-8b9a-7cb65a4e0095.png?v=1754991655&width=1426",
+    "Campus 00s": "https://images-beta.laced.com/products/d53c937e-4348-4975-a67e-e2a8a5b0e11c.jpg?width=3840"
+  },
+
+
   "new-balance": {
     "550": "https://campioshop.ru/upload/iblock/e7b/56or4l9brxx6og3j4hbe1vgcb9skh8gl.jpg",
     "574 Core": "https://www.beyondstore.fi/tuotekuvat/1200x1200/ml574evg_nb_02_i-dw_detail_main_lg-bgc-f1f1f1-layer-1-bgcolor-f1f1f1-blendMode-mult-scale-10-wid-1600-hei-1600-2.jpg",
