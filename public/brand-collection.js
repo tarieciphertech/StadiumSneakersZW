@@ -1,5 +1,20 @@
 const modelImages = {
 
+  "new-balance": {
+    "550": "https://campioshop.ru/upload/iblock/e7b/56or4l9brxx6og3j4hbe1vgcb9skh8gl.jpg",
+    "574 Core": "https://www.beyondstore.fi/tuotekuvat/1200x1200/ml574evg_nb_02_i-dw_detail_main_lg-bgc-f1f1f1-layer-1-bgcolor-f1f1f1-blendMode-mult-scale-10-wid-1600-hei-1600-2.jpg",
+    "2002R": "https://static.shoeprize.com/open_raffle/main_carousel/None/ML2002RC-shoeprize-NEW-BALANCE-2002R-GREY-17839-1643352818668.jpg"
+  },
+  skechers: {
+    "Uno - Stand on Air": "https://planetasport.rs/media/catalog/product/cache/730df358d17d054d41286016a848c691/5/2/52458-wht.jpg?v=3e07c8f8d4",
+    "D'Lites": "https://www.skechers.co.th/cdn/shop/files/150038_NAT_1x_5e047c42-00d5-438e-b673-7221be31c76d.jpg?v=1767153991",
+    "Go Run Ride 11": "https://aad216.a-cdn.akinoncloud.com/products/2023/11/20/82720/8f2f6312-80a8-4c00-af1f-5eb23063e15e_size2010x2010_cropCenter.jpg"
+  },
+  reebok: {
+    "Pump Omni Zone II": "https://reebok.com.au/cdn/shop/files/15-581320.jpg?v=1770134565&width=2200"
+  },
+
+
   asics: {
     "GEL-1130": "https://www.buzzsneakers.rs/files/images/slike-proizvoda/media/120/1201B019-100/images/1201B019-100.jpg",
     "GEL-Kayano 14": "https://uptown-store.fr/cdn/shop/files/6DE9C13C-BD30-4039-A09C-7D46509E9428.png?v=1737654441&width=1066",
